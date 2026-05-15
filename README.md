@@ -11,7 +11,7 @@ View my portfolio here:
 
 ## Featured Project
 
-### Nexora AI - Business Assistant Chatbot
+### [Nexora AI - Business Assistant Chatbot](https://github.com/jaskiranpreetjassal/nexora-ai)
 
 Nexora AI is my final-year project: a proof-of-concept business assistant chatbot designed to help users schedule, reschedule, cancel, and view meetings through text and voice input.
 
